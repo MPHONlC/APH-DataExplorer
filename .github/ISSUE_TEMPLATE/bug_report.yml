@@ -1,0 +1,72 @@
+name: "\U0001f41b Bug Report"
+description: Create a report to help improve APH Data Explorer
+title: '[BUG] '
+labels:
+- bug
+assignees:
+- MPHONlC
+body:
+- type: textarea
+  id: describe
+  attributes:
+    label: Describe the bug
+    description: A clear and concise description of what the bug is.
+  validations:
+    required: true
+- type: dropdown
+  id: platform
+  attributes:
+    label: Platform
+    description: What runs EsoExtractData for you (Run it with, under Menu > Settings).
+    options:
+    - Linux, Wine
+    - Linux, Proton
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: App version
+    description: Menu > About shows it.
+    placeholder: e.g. 2026.10.21.05.09
+  validations:
+    required: true
+- type: input
+  id: distribution
+  attributes:
+    label: Linux distribution and desktop
+    placeholder: e.g. CachyOS, KDE Plasma 6 on Wayland
+  validations:
+    required: true
+- type: input
+  id: runner
+  attributes:
+    label: Wine or Proton version
+    placeholder: e.g. wine-10.0, or GE-Proton10-4
+- type: textarea
+  id: reproduce
+  attributes:
+    label: To Reproduce
+    description: Steps to reproduce the behavior.
+    placeholder: '1. What you were doing:
+
+      2. Action taken:
+
+      3. Error seen:'
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+    description: A clear and concise description of what you expected to happen.
+- type: textarea
+  id: evidence
+  attributes:
+    label: Screenshots/Logs
+    description: Start the app from a terminal with ./aph-data-explorer and paste what it prints, or attach a screenshot.
+- type: textarea
+  id: additional
+  attributes:
+    label: Additional context
+    description: Anything else about the setup (live or PTS, Steam, Flatpak or a Wine prefix, which archive and file).

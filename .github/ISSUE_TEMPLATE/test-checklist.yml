@@ -1,0 +1,57 @@
+name: "✅ APH Data Explorer Test Checklist"
+description: Run through APH Data Explorer's checklist on your setup and report results
+title: '[TEST] '
+labels:
+- testing
+assignees:
+- MPHONlC
+body:
+- type: markdown
+  attributes:
+    value: Thanks for testing **APH Data Explorer**! Check off everything you actually tested and confirmed working. Anything broken or partly working, describe it in the notes field at the end instead of checking it off.
+- type: input
+  id: version
+  attributes:
+    label: App version
+    description: Menu > About shows it.
+    placeholder: e.g. 2026.10.21.05.09
+  validations:
+    required: true
+- type: dropdown
+  id: platform
+  attributes:
+    label: Platform
+    description: What runs EsoExtractData for you (Run it with, under Menu > Settings).
+    options:
+    - Linux, Wine
+    - Linux, Proton
+  validations:
+    required: true
+- type: checkboxes
+  id: tests
+  attributes:
+    label: Tests confirmed working
+    options:
+    - label: 'First start: The app finds the game, Wine or Proton, EsoExtractData and any extracted folders on its own, or opens on the setup page that says what is missing.'
+    - label: 'Setup page: Choose the EsoExtractData folder, open the UESP page and add a game folder from its buttons.'
+    - label: 'Settings: Menu > Settings, press Search and Find installs, then switch Run it with between Wine and a Proton build.'
+    - label: 'App menu entry: ./install.sh adds APH Data Explorer with its icon to your app menu, and ./install.sh --uninstall removes it.'
+    - label: 'Archives: Switch between the archive chips and between live and PTS.'
+    - label: 'Folders and Pinned: Jump around with the folder tree, pin a folder (also one under unmapped), then open it from Pinned.'
+    - label: 'The list: Open folders with double click and Enter, go up with Backspace, jump back with the path at the top, and sort by name, type and size.'
+    - label: 'Search: Search a name in this archive and in every archive, a #12345 file index, and a Regex pattern.'
+    - label: 'Image previews: Select a DDS, an .xv4 and a PNG; each shows on a checkerboard.'
+    - label: 'Text previews: Select a Lua, an XML and a .lang file; the .lang shows as a CSV table.'
+    - label: 'Sound previews: Play a sound, seek, change the volume, and switch Output (System default follows a new default output, such as Bluetooth headphones).'
+    - label: 'Folder inspector: Select a folder; the inspector shows its size and what kinds of files it holds.'
+    - label: 'Queue: Add a folder, a file and search results (Ctrl+E shows or hides the queue), untick a kind, add a name filter, pick where to write, then Extract with DDS to PNG and LANG to CSV.'
+    - label: 'Cancel: Cancel an extraction halfway; no temporary folder is left behind in the destination.'
+    - label: 'Menu extractions: Use Queue files by name or extension, then Map tiles only.'
+    - label: 'LANG tools: Turn a .lang into CSV and text, turn it back into a .lang, and compare two .lang files.'
+    - label: 'Themes: Switch between Dark and Light and between the green and blue accent.'
+    - label: 'File tables: Menu > Read the file tables again rebuilds them, and the next start opens straight away from the saved tables.'
+- type: textarea
+  id: notes
+  attributes:
+    label: Notes
+    description: Anything broken or partly working, what you did and what you saw.
