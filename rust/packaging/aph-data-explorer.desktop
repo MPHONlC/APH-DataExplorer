@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=APH Data Explorer
+Comment=Browse, search, preview and extract The Elder Scrolls Online's game files
+Exec=aph-data-explorer
+Icon=aph-data-explorer
+Categories=Game;Utility;
+StartupWMClass=aph-data-explorer
+Terminal=false

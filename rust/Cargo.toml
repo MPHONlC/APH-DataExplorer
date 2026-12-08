@@ -1,0 +1,27 @@
+[package]
+name = "aph-data-explorer"
+version = "2026.10.21"
+edition = "2021"
+description = "Browse, search, preview and extract The Elder Scrolls Online's game archives on Linux"
+authors = ["APHONlC"]
+license = "LicenseRef-Proprietary"
+publish = false
+
+[dependencies]
+eframe = "0.29.1"
+egui = "0.29.1"
+egui_extras = "0.29.1"
+serde = { version = "1.0.210", features = ["derive"] }
+serde_json = "1.0.128"
+dirs = "5.0.1"
+regex = "1.11.1"
+sha1 = "0.10.6"
+libc = "0.2.161"
+image = { version = "0.25.4", default-features = false, features = ["png", "jpeg", "tga", "bmp", "gif"] }
+texture2ddecoder = "0.1.1"
+symphonia = { version = "0.5.4", default-features = false, features = ["ogg", "vorbis", "wav", "pcm", "adpcm", "mp3"] }
+
+[profile.release]
+opt-level = 3
+lto = false
+strip = true
